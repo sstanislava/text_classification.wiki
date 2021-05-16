@@ -2,7 +2,7 @@ Computer Vision Resources:
 
 This course drew from the following resources:
 
-W​eek 1:
+**COMPUTER VISION BASICS:**
 
 -​ Fully Convolutional Networks for Semantic Segmentation (Long, Shelhamer & Darrell, 2014):
 https://people.eecs.berkeley.edu/~shelhamer/data/fcn.pdf
@@ -17,7 +17,7 @@ http://liangchiehchen.com/projects/DeepLab.html
 -​ Mask R-CNN (He, Gkioxari, Dollár & Girshick, 2017)
 https://arxiv.org/abs/1703.06870
 
-W​eek 2:
+**OBJECT DETECTION**
 
 -​  Amazon Rekognition:
 https://aws.amazon.com/rekognition/?blog-cards.sort-by=item.additionalFields.createdDate&blog-cards.sort-order=desc
@@ -47,7 +47,7 @@ https://arxiv.org/abs/1708.02002
 -​ TensorFlow's Model Garden:
 https://github.com/tensorflow/models
 
-W​eek 3:
+**IMAGE SEGMENTATION**
 
 -​ Fully Convolutional Networks for Semantic Segmentation (Long, Shelhamer & Darrell, 2014)
 
@@ -55,7 +55,7 @@ W​eek 3:
 
 -​ U-Net: Convolutional Networks for Biomedical Image Segmentation (Ronneberger, Fischer & Brox, 2015)
 
-W​eek 4:
+**Visualization and Interpretability**
 
  -​ Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization (Selvaraju, Cogswell, Das, Vedantam,
   Parikh & Batra, 2019)
