@@ -4,35 +4,48 @@ This course drew from the following resources:
 
 W​eek 1:
 
--​ Fully Convolutional Networks for Semantic Segmentation (Long, Shelhamer & Darrell, 2014)
+-​ Fully Convolutional Networks for Semantic Segmentation (Long, Shelhamer & Darrell, 2014):
+https://people.eecs.berkeley.edu/~shelhamer/data/fcn.pdf
 
--​ U-Net: Convolutional Networks for Biomedical Image Segmentation (Ronneberger, Fischer & Brox, 2015)
+-​ U-Net: Convolutional Networks for Biomedical Image Segmentation (Ronneberger, Fischer & Brox, 2015):
+https://lmb.informatik.uni-freiburg.de/people/ronneber/u-net/
 
 -​ DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs
   (Chen, Papandreou, Kokkinos, Murphy, and Yuille, 2016)
+http://liangchiehchen.com/projects/DeepLab.html
 
 -​ Mask R-CNN (He, Gkioxari, Dollár & Girshick, 2017)
+https://arxiv.org/abs/1703.06870
 
 W​eek 2:
 
--​  Amazon Rekognition
+-​  Amazon Rekognition:
+https://aws.amazon.com/rekognition/?blog-cards.sort-by=item.additionalFields.createdDate&blog-cards.sort-order=desc
 
--​ PowerAI
+-​ PowerAI:
+https://cloud.ibm.com/catalog#services
 
--​ DIGITS
+-​ DIGITS:
+https://developer.nvidia.com/digits
 
 -​ (R-CNN) Rich feature hierarchies for accurate object detection and semantic segmentation (Girshick, Donahue, Darrell &
-  Malik, 2013)
+  Malik, 2013):
+https://arxiv.org/abs/1311.2524
 
--​ Fast R-CNN (Girshick, 2015)
+-​ Fast R-CNN (Girshick, 2015):
+https://arxiv.org/abs/1504.08083
 
-- TensorFlow Hub
+- TensorFlow Hub:
+https://www.tensorflow.org/hub
 
-- Object Detection API
+- Object Detection API:
+https://www.coursera.org/learn/advanced-computer-vision-with-tensorflow/supplement/m2Z8o/read-about-the-object-detection-api
 
--​ (RetinaNet) Focal Loss for Dense Object Detection (Lin, Goyal, Girshick, He &  Dollár, 2017)
+-​ (RetinaNet) Focal Loss for Dense Object Detection (Lin, Goyal, Girshick, He &  Dollár, 2017):
+https://arxiv.org/abs/1708.02002
 
--​ TensorFlow's Model Garden
+-​ TensorFlow's Model Garden:
+https://github.com/tensorflow/models
 
 W​eek 3:
 
